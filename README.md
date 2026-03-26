@@ -1,0 +1,2 @@
+# manka.mn
+manka.mn
